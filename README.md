@@ -43,15 +43,17 @@ flowchart LR
 | Personal memory | Each agent keeps its own, next to the shared one, plus a written handover for every restart. |
 | Work tracking | A tracker in which every item has an owner and a different reviewer. |
 | Messaging | Plain files in lanes on the NAS. A service was deliberately not chosen. |
-| Monitoring | About a hundred monitors, per-seat guards, a health engine, and a log store for network events with a daily report-only audit. |
-| Budget | One shared subscription pot, a gate by kind of work, and a scheduler that turns idle quota into work. |
+| Monitoring | About a hundred monitors, per-seat guards (Kardia), a health engine (Panoptes), and a log store for network events with a daily report-only audit. |
+| Budget | One shared subscription pot, a gate by kind of work, and a scheduler that turns idle quota into work (the gate is called Kairos). |
 | Safety | A command filter in front of every shell, the single-writer rule, four-eyes review, and a short list of decisions only the owner takes. |
+| Numbers | 3,899 tracker items, over 1,100 worklog entries, over 130 canon books, 29 laws, 1,294 test suites found by the nightly gate (measured 2026-12-22, see [Overview](docs/overview.md)). |
 | Public project | Aion, an evidence-graded atlas of history: [the globe](https://aion.eanna.house/site/) and [its GitHub page](https://github.com/Mbrilman/aion-time-globe). |
 
 ## Where to start
 
 | If you want to know | Read |
 |---|---|
+| The whole thing in five minutes | [Overview](docs/overview.md) |
 | How the machines fit together | [Architecture](docs/architecture.md) |
 | Who does what and why the roles are split | [Agents](docs/agents.md) |
 | How the agents keep each other honest | [Method](docs/method.md), [The dream and the review systems](docs/dream-and-review.md) |
