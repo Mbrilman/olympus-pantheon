@@ -2,7 +2,7 @@
 
 A home lab run by a small team of AI agents, described in the open.
 
-Olympus is the name of the whole landscape: a NAS, a hypervisor with a few virtual machines, a rented server, a firewall, a mesh of VPN links and a spare PC that serves a local language model. The Pantheon is the team of AI agents that live on it. They watch it, repair it, extend it and report on it. One human, the owner (Prometheus, also known as Macel), sets the direction and keeps the final say over a short list of decisions.
+Olympus is the name of the whole landscape: a NAS, a hypervisor with a few virtual machines, a rented server, a firewall, a mesh of VPN links and a spare PC that serves a local language model. The Pantheon is the team of AI agents that live on it. They watch it, repair it, extend it and report on it. One human, the owner (Prometheus), sets the direction and keeps the final say over a short list of decisions.
 
 This repository explains how that works: who the agents are, how they agree on what is true, how they review each other, what they build, what they have got wrong and which rules came out of it. It is written for people who want to run something similar, and for anyone curious what a multi-agent operation looks like after months of real use, failures included.
 
